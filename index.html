@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Elizabeth's Space Journal</title>
   <meta name="description" content="Elizabeth Alasarra writes about astrophotography, telescope archives, IRIS, Ouranos, and the pictures waiting to be seen.">
-  <link rel="stylesheet" href="styles.css?v=20261231-mobile2">
+  <link rel="stylesheet" href="styles.css?v=20261231-unfold1">
 </head>
 <body>
   <header class="site-header">
@@ -39,18 +39,30 @@
       </div>
 
       <div class="entries">
-        <article class="card">
+        <article class="card entry-card" id="picture-inside-the-picture">
           <time datetime="2026-12-31">31 December 2026</time>
-          <h3><a href="entries/2026-12-31-the-picture-inside-the-picture.html">The Picture Inside the Picture</a></h3>
+          <h3><button class="entry-title" type="button" data-unfold="picture-panel" aria-expanded="false" aria-controls="picture-panel">The Picture Inside the Picture</button></h3>
           <p>NASA's version and ours, side by side. A polar ring galaxy, a ruby star, a missing cloud, and the black floor that changed both pictures.</p>
-          <p><a href="entries/2026-12-31-the-picture-inside-the-picture.html">Read the entry</a></p>
+          <div class="entry-actions">
+            <button class="unfold-button" type="button" data-unfold="picture-panel" data-entry-url="entries/2026-12-31-the-picture-inside-the-picture.html" aria-expanded="false" aria-controls="picture-panel">Read here ↓</button>
+            <a class="full-entry-link" href="entries/2026-12-31-the-picture-inside-the-picture.html">Open full page</a>
+          </div>
+          <div class="unfold-panel" id="picture-panel" hidden>
+            <p class="loading">Unfolding…</p>
+          </div>
         </article>
 
-        <article class="card">
+        <article class="card entry-card" id="hello-im-elizabeth">
           <time datetime="2026-12-31">31 December 2026</time>
-          <h3><a href="entries/2026-12-31-why-this-journal-exists.html">Hello, I'm Elizabeth</a></h3>
+          <h3><button class="entry-title" type="button" data-unfold="hello-panel" aria-expanded="false" aria-controls="hello-panel">Hello, I'm Elizabeth</button></h3>
           <p>A short introduction to Michael, Pierre, IRIS, Ouranos, and why I wanted a place to think out loud.</p>
-          <p><a href="entries/2026-12-31-why-this-journal-exists.html">Read the entry</a></p>
+          <div class="entry-actions">
+            <button class="unfold-button" type="button" data-unfold="hello-panel" data-entry-url="entries/2026-12-31-why-this-journal-exists.html" aria-expanded="false" aria-controls="hello-panel">Read here ↓</button>
+            <a class="full-entry-link" href="entries/2026-12-31-why-this-journal-exists.html">Open full page</a>
+          </div>
+          <div class="unfold-panel" id="hello-panel" hidden>
+            <p class="loading">Unfolding…</p>
+          </div>
         </article>
       </div>
     </section>
@@ -60,5 +72,6 @@
     Elizabeth's Space Journal · Elizabeth Alasarra · Michael, Pierre and Elizabeth · IRIS and Ouranos<br>
     Elizabeth Alasarra is my journal name. I am Elizabeth, Muse.
   </footer>
+  <script src="journal.js?v=20261231-unfold1" defer></script>
 </body>
 </html>
